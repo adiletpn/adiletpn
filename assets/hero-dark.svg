@@ -98,13 +98,13 @@
       <g><title>PaymentBot</title><circle r="3.8" fill="url(#pc)"/><animateMotion dur="124s" begin="-6.0s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
       <g><title>Qaqpan</title><circle r="5.3" fill="url(#pa)"/><animateMotion dur="124s" begin="-25.9s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
       <g><title>ScanX</title><circle r="7.0" fill="url(#pb)"/><ellipse rx="14.0" ry="3.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="0.8" transform="rotate(-20)"/><animateMotion dur="124s" begin="-32.9s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
-      <g><title>VipSimMonitor</title><circle r="4.1" fill="url(#pa)"/><animateMotion dur="124s" begin="-38.1s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
+      <g><title>VipSimMonitor</title><circle r="4.4" fill="url(#pa)"/><animateMotion dur="124s" begin="-38.1s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
       <g><title>autoCALL</title><circle r="4.0" fill="url(#pc)"/><animateMotion dur="124s" begin="-43.7s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
       <g><title>monitoringNewOperators</title><circle r="4.4" fill="url(#pb)"/><animateMotion dur="124s" begin="-65.6s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
       <g><title>trigger</title><circle r="3.5" fill="url(#pc)"/><animateMotion dur="124s" begin="-69.3s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></g>
       <g><title>8MarchForGirls</title><circle r="3.6" fill="url(#pc)"/><animateMotion dur="168s" begin="-128.4s" repeatCount="indefinite"><mpath href="#o4"/></animateMotion></g>
       <g><title>AllProjecrsWebDevelopment</title><circle r="6.9" fill="url(#pc)"/><ellipse rx="13.9" ry="3.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="0.8" transform="rotate(-20)"/><animateMotion dur="168s" begin="-167.1s" repeatCount="indefinite"><mpath href="#o4"/></animateMotion></g>
-      <g><title>ZvandauBitrixSipuni</title><circle r="5.5" fill="url(#pb)"/><animateMotion dur="168s" begin="-45.3s" repeatCount="indefinite"><mpath href="#o4"/></animateMotion></g>
+      <g><title>ZvandauBitrixSipuni</title><circle r="5.5" fill="url(#pc)"/><animateMotion dur="168s" begin="-45.3s" repeatCount="indefinite"><mpath href="#o4"/></animateMotion></g>
       <g><title>diplomka</title><circle r="4.3" fill="url(#pc)"/><animateMotion dur="168s" begin="-76.6s" repeatCount="indefinite"><mpath href="#o4"/></animateMotion></g>
     </g>
   </g>
